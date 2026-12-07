@@ -27,3 +27,7 @@ Giao diện điện thoại phải giống thiết bị thật. Chọn một h�
 - Chuyển khoản có trạng thái, số tiền, người nhận, thời gian và nút hoàn tất. Bài đăng có ảnh đại diện, tên, thời gian và hàng tương tác. Cuộc gọi có khung hình từ camera đúng bối cảnh, hình thu nhỏ, nút mic, camera và kết thúc.
 - Hiển thị đúng tiến trình trước và sau thao tác. Nhân vật nhìn máy trên tay. Khi cần đọc, phóng vào nội dung hoặc đặt bản phóng cạnh người dùng. Giữ nguyên giao diện khi đổi cỡ cảnh. Không chèn ngón tay giả lên hình phóng.
 - Chọn ảnh bối cảnh đã duyệt làm mẫu trực tiếp khi tạo cảnh mới. Đối chiếu cạnh nhau ở cùng tỷ lệ, kể cả khi chuyển từ quê lên phố. Kiểm tra độ dày và màu viền, bảng màu, độ chi tiết vật liệu, nét cây lá, hướng sáng và kiểu đổ bóng. Giữ sơ đồ, cửa, đồ đạc và lối đi nhất quán khi đổi góc.
+
+## Chọn cảnh theo lời kể
+
+Trước khi dựng, ghi theo từng câu hoặc từng nhịp lời: ai đang làm gì, ở đâu, vật nào thay đổi, khán giả phải thấy gì. Khi câu kể chuyển sang hành trình, công việc hoặc ký ức, chuyển hình đến đúng hành động, địa điểm và thời điểm đó. Ví dụ “về quê thăm ba” bắt đầu bằng hành trình về nhà, tới cửa, sau đó mới cho thấy điều người con phát hiện. Nếu lời kể liệt kê nhiều việc, chia thành nhiều hình theo đúng thứ tự. Giữ góc đối thoại khi cuộc trò chuyện thực sự là trọng tâm. Khi kiểm tra, đối chiếu từng đoạn âm thanh với hình đang hiện, đặc biệt câu mở cảnh.
