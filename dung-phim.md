@@ -6,6 +6,8 @@ Chia theo hành động và lời thoại. Ghi ai ở đâu, nhìn gì, tay nào
 
 Vẽ sơ đồ nhà và vị trí đồ đạc. Dựng nền đủ rộng cho toàn bộ đường máy và đủ nét ở cỡ gần nhất. Tách mọi thứ có tương tác. Ví dụ rèm cần nền trống, ray và từng vạt riêng. Khi kéo, vải dồn về mép, giữ nguyên số vạt và trạng thái ở cảnh kế.
 
+Đặt lớp chuyển động ngay trên nền gốc, căn theo chỗ nó thực sự gắn, trượt hoặc được cầm. Dựng sẵn phần cảnh sẽ lộ ra. Với cửa, lấy kích thước từ lòng khung và đặt trục xoay dọc bản lề. Thử đóng kín, mở hé và mở đủ cho nhân vật bước qua. Khi đổi góc máy, giữ cùng ô cửa, phía bản lề và góc mở tại thời điểm cắt.
+
 ## Máy quay và diễn xuất
 
 Theo trọng tâm câu chuyện. Hai người đối thoại thường cần trung cảnh cả hai. Khi kể quá khứ, cho thấy sự việc trong quá khứ. Giữ trục nhìn. Tin nhắn liên tiếp dùng chung góc, tiến nhẹ đến dòng mới. Nhân vật nhìn thiết bị thật, bảng phóng to chỉ giúp khán giả đọc. Dùng chuyển động nối khi đổi tư thế. Giữ vị trí nhân vật qua các cú cắt.
