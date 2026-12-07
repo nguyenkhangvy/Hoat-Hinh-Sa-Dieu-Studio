@@ -3,7 +3,7 @@ import argparse, json, math, subprocess, wave, struct
 from pathlib import Path
 from functools import lru_cache
 from PIL import Image, ImageDraw, ImageOps
-import imageio_ffmpeg
+import imageio_ffmpeg, timeline, re
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'outputs'
@@ -20,7 +20,9 @@ def inventory():
     for p in sorted(root.rglob('*')):
         if p.is_file() and p.name != '.gitkeep':
             kind = next((k for k,v in groups.items() if p.suffix.lower() in v.split()), 'other')
-            rows.append(dict(path=p.relative_to(root).as_posix(), kind=kind, folder=p.parent.name))
+            words=set(re.findall(r'[^\W_]+',p.relative_to(root).as_posix().lower()))
+            tags=sorted(words.intersection('vui buồn giận khóc cười sợ nam nữ già trẻ'.split()))
+            rows.append(dict(suggested_tags=tags,path=p.relative_to(root).as_posix(), kind=kind, folder=p.parent.name))
     save(OUT/'inventory.json', rows)
     print(len(rows), 'assets')
 
@@ -39,23 +41,27 @@ def sprite(path,flip):
         im=src.convert('RGBA')
     return ImageOps.mirror(im) if flip else im
 
-def render(path):
+def render(path,target=None,ensure_audio=False):
     scene=json.loads(path.read_text(encoding='utf-8-sig'))
+    timeline.sync(scene,path.parent)
     w,h=scene.get('size',[1280,720])
     fps=scene.get('fps',24)
     duration=scene['seconds']
     tracks=scene.get('audio',[])
-    output=OUT/(path.stem+'.mp4')
-    tmp=output.with_suffix('.partial.mp4')
+    output=target or OUT/(path.stem+'.mp4')
+    tmp=output.with_suffix('.partial'+output.suffix)
     args=[FF,'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{w}x{h}','-r',str(fps),'-i','-']
     filters=[]
     for i,tr in enumerate(tracks,1):
         args+=['-i',str(path.parent/tr['file'])]
         delay=round(1000*tr.get('start',0))
         filters.append(f"[{i}:a]adelay={delay}:all=1,volume={float(tr.get('gain',1))}[a{i}]")
+    if ensure_audio and not tracks:
+        args+=['-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-map','0:v','-map','1:a','-c:a','aac']
     if tracks:
         filters.append(''.join(f'[a{i+1}]' for i in range(len(tracks)))+f'amix=inputs={len(tracks)}:normalize=0,alimiter=latency=1,apad[m]')
-        args+=['-filter_complex',';'.join(filters),'-map','0:v','-map','[m]','-c:a','aac','-ar','48000']
+        args+=['-filter_complex',';'.join(filters),'-map','0:v','-map','[m]','-c:a','aac','-ar','48000','-ac','2']
+    if ensure_audio:args[args.index('-c:a')+1]='pcm_s16le'
     args+=['-t',str(duration),'-c:v','libx264','-pix_fmt','yuv420p','-movflags','+faststart',str(tmp)]
     with subprocess.Popen(args,stdin=subprocess.PIPE) as proc:
         for frame in range(round(duration*fps)):
@@ -75,7 +81,7 @@ def render(path):
                     raise ValueError(f'Camera outside canvas at {t}')
                 canvas=canvas.resize((w,h),Image.Resampling.BICUBIC,box=(x,y,x+w/z,y+h/z))
             if frame in (0,round(duration*fps)//2,round(duration*fps)-1):
-                canvas.save(OUT/f'{path.stem}-{frame}.png')
+                canvas.save(output.parent/f'{output.stem}-{frame}.png')
             proc.stdin.write(canvas.convert('RGB').tobytes())
     if proc.returncode:
         raise RuntimeError('FFmpeg failed')
@@ -138,12 +144,15 @@ def demo():
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('action',choices=['demo','inventory','render'])
+    parser.add_argument('action',choices=['demo','inventory','render','film'])
     parser.add_argument('scene',nargs='?',type=Path)
     args=parser.parse_args()
     OUT.mkdir(exist_ok=True)
-    if args.action=='render':
+    if args.action in ('render','film'):
         if not args.scene:parser.error('Missing scene JSON')
-        render(args.scene.resolve())
+        if args.action=='film':
+            timeline.film(args.scene.resolve(),render,OUT)
+        else:
+            render(args.scene.resolve())
     elif args.action=='inventory':inventory()
     else:demo()
