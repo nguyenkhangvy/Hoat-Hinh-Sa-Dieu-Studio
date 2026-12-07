@@ -34,7 +34,7 @@ Nếu cài đặt lỗi, mở terminal trong thư mục repo, kiểm tra python 
 
 ## Studio 0.2 — Tự căn thoại và ghép tập
 
-Trong bản sao demo.json, xóa beats khỏi lớp có talk. Thêm "speaker":"Ba" vào lớp đó và vào từng đường tiếng của ông Ba. Mỗi vai dùng tệp thoại riêng. Để nhạc và tiếng nền không có speaker. Studio dò âm lượng mỗi 50 ms và xen ảnh nghỉ khi âm kéo dài. Đây là nhịp gần đúng. Nếu cần chỉnh tay, thêm lại beats theo giây tính từ đầu cảnh. Có thể dùng WAV xuất từ bất kỳ công cụ tạo giọng nào.
+Trong bản sao demo.json, xóa beats khỏi lớp có talk. Thêm "speaker":"Ba" vào lớp đó và vào từng đường tiếng của ông Ba. Mỗi vai dùng tệp thoại riêng. Để nhạc và tiếng nền không có speaker. Studio đo tiếng riêng của từng vai mỗi 25 ms. Ảnh nói hiện quanh đỉnh âm, ảnh nghỉ hiện ở khoảng lặng và chỗ hạ giọng giữa hai nhịp. Đây là ước lượng theo âm lượng. Nghe lại câu nói nhanh và câu kéo dài để chỉnh nhịp nếu cần. Nếu cần chỉnh tay, thêm lại beats theo giây tính từ đầu cảnh. Có thể dùng WAV xuất từ bất kỳ công cụ tạo giọng nào.
 
 Để ghép tập, đặt tap01.json cạnh các tệp cảnh. Nội dung mẫu
 

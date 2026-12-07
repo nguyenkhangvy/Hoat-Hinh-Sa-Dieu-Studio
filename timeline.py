@@ -11,20 +11,43 @@ def speech(path, start=0):
     samples=array('h',raw)
     if sys.byteorder!='little':
         samples.byteswap()
-    # 50 ms windows. Hold short closed frames inside sustained speech.
-    levels=[sum(abs(v) for v in samples[i:i+400])/400 for i in range(0,len(samples),400)]
-    threshold=max(35,max(levels,default=0)*.06)
-    beats=[]
-    run=0
-    for i,level in enumerate(levels):
-        run=run+1 if level>threshold else 0
-        if run and (run-1)%5<3:
-            t=start+i*.05
-            if beats and abs(beats[-1][1]-t)<.001:
-                beats[-1][1]=t+.05
-            else:
-                beats.append([t,t+.05])
+    return voice_beats(samples, 8000, start)
+
+
+def voice_beats(samples, rate, start=0):
+    """Open on voice energy peaks, close at dips and pauses."""
+    size = max(1, round(rate * .025))
+    levels = [sum(abs(float(v)) for v in samples[i:i+size]) / size
+              for i in range(0, len(samples), size)]
+    floor = max(35, max(levels, default=0) * .035)
+    peaks = []
+    for i, level in enumerate(levels):
+        if level <= floor or level < max(levels[max(0,i-2):i+3]):
+            continue
+        if peaks:
+            prev = peaks[-1]
+            valley = min(levels[prev:i+1])
+            if i-prev < 4 or valley > .62 * min(level, levels[prev]):
+                if level > levels[prev]:
+                    peaks[-1] = i
+                continue
+        peaks.append(i)
+    beats = []
+    for j, peak in enumerate(peaks):
+        left, right = peak, peak+1
+        threshold = max(floor, levels[peak] * .27)
+        while left > 0 and levels[left-1] > threshold:
+            left -= 1
+        while right < len(levels) and levels[right] > threshold:
+            right += 1
+        if j:
+            left = max(left, (peaks[j-1]+peak)//2+1)
+        if j+1 < len(peaks):
+            right = min(right, (peak+peaks[j+1])//2-1)
+        end = min(len(samples), max(peak+1,right)*size)
+        beats.append([start+left*size/rate, start+end/rate])
     return beats
+
 
 def sync(scene,folder):
     for layer in scene['layers']:
