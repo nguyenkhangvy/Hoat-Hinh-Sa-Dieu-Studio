@@ -4,11 +4,13 @@
 
 Hướng dẫn dựng hoạt hình 2D bằng nhân vật ghép lớp. Bạn có thể dùng phần mềm có lớp ảnh, điểm xoay, dòng thời gian và âm thanh. Kho này cung cấp cách dựng và mẫu kiểm tra. Hãy chuẩn bị hình, giọng và nhạc bạn có quyền sử dụng.
 
-**[Bắt đầu từ kho trống, tải tài nguyên, tạo giọng Việt và phối âm](bat-dau.md)**
+## Bắt đầu một cảnh phim
 
-## Làm cảnh đầu tiên trong 8 giây
+Mở [quy trình dựng](dung-phim.md) trước. Chọn nhân vật, bối cảnh và một đoạn động tác trong kho làm mẫu. Ghép nhân vật lên nền và đặt cạnh mẫu ở cùng tỷ lệ ngay từ bản thử đầu tiên.
 
-Chuẩn bị nền phòng, một ghế, nhân vật ngồi, hai ảnh mặt cùng kích thước và một câu thoại tự thu. Tạo cảnh 1280 × 720, 24 hình mỗi giây.
+### Bài thử 8 giây
+
+Lấy nền phòng, ghế và nhân vật ngồi từ bộ vừa chọn. Chuẩn bị cặp mặt nghỉ/nói của cùng biểu cảm và một câu thoại tự thu. Tạo cảnh 1280 × 720, 24 hình mỗi giây.
 
 | Thời gian | Hình và tiếng |
 |---|---|
@@ -27,4 +29,4 @@ Xuất MP4 H.264 có âm thanh AAC. Xem lại trên điện thoại và điền 
 - [Phiếu kiểm tra từng cảnh](kiem-tra.md)
 - [Cách đóng góp](CONTRIBUTING.md)
 
-Có thể mở thư mục bằng Codex và yêu cầu “Đọc hướng dẫn dự án, kiểm kê tài nguyên của tôi, dựng cảnh thử 8 giây rồi tự kiểm tra từng mục. Báo phần còn thiếu trước khi tạo mới.”
+Có thể mở thư mục bằng Codex và yêu cầu “Kiểm kê tài nguyên, chọn mẫu kho, đối chiếu nét người và nền rồi dựng cảnh động 8 giây theo quy trình. Xem lại bản xuất. Báo phần còn thiếu trước khi tạo mới.”
