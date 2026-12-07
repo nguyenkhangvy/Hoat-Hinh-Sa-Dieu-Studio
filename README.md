@@ -1,5 +1,7 @@
 # Hoạt Hình Sa Điêu Studio
 
+**[Cài đặt và chạy Studio 0.2](chay-studio.md)** · [Chuẩn bị tài nguyên và giọng Việt](bat-dau.md)
+
 Hướng dẫn dựng hoạt hình 2D bằng nhân vật ghép lớp. Bạn có thể dùng phần mềm có lớp ảnh, điểm xoay, dòng thời gian và âm thanh. Kho này cung cấp cách dựng và mẫu kiểm tra. Hãy chuẩn bị hình, giọng và nhạc bạn có quyền sử dụng.
 
 **[Bắt đầu từ kho trống, tải tài nguyên, tạo giọng Việt và phối âm](bat-dau.md)**
