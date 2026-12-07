@@ -1,0 +1,1 @@
+Đọc README.md, dung-phim.md, phan-lop.md và kiem-tra.md trước khi dựng. Ưu tiên tài nguyên có sẵn. Ghi rõ phần chưa kiểm tra. Chỉ gọi mẫu đã duyệt khi người dùng xác nhận. Cập nhật tài liệu khi quy tắc thay đổi. Không đưa dữ liệu riêng hoặc tài nguyên thiếu quyền phân phối vào Git.

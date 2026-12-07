@@ -1,0 +1,7 @@
+private/
+outputs/
+.env
+*.mp4
+*.fla
+*.rar
+*.zip

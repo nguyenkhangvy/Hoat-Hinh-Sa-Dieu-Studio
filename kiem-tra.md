@@ -1,0 +1,9 @@
+# Phiếu từng cảnh
+Ghi tên cảnh, phiên bản, mốc thời gian, người kiểm tra và bằng chứng. Mục chưa xem để trống.
+
+- [ ] Đúng nhân vật, nét mặt, trang phục, hướng mắt và nguồn phát tiếng.
+- [ ] So đầu, giữa, cuối và khung tiếp xúc. Vai, khuỷu, cổ tay, hông, chân, giày liền nhau.
+- [ ] Thử tắt từng lớp. Khe hở trong suốt. Tay xa được che đúng. Chân bám sàn.
+- [ ] So cảnh liền trước và sau. Vật cầm, vị trí, ánh sáng và góc nhìn liên tục.
+- [ ] Xem MP4 ở tốc độ thật. Kiểm tra âm thanh, nhịp thoại, chữ và mép khung khi máy di chuyển.
+- [ ] Ghi lỗi, sửa và xem lại bản xuất. Phân biệt phần đã duyệt với phần còn thử.

@@ -1,0 +1,21 @@
+# Từ kịch bản đến phim
+
+## Chuẩn bị
+
+Chia theo hành động và lời thoại. Ghi ai ở đâu, nhìn gì, tay nào cầm vật gì, trạng thái trước và sau. Chọn nhân vật theo tuổi, giới, trang phục, thời đại và cảm xúc. Giữ ảnh chuẩn để đối chiếu qua các góc. Ưu tiên dùng lại kho. Đưa phần thiếu ra duyệt trước khi dựng dài.
+
+Vẽ sơ đồ nhà và vị trí đồ đạc. Dựng nền đủ rộng cho toàn bộ đường máy và đủ nét ở cỡ gần nhất. Tách mọi thứ có tương tác. Ví dụ rèm cần nền trống, ray và từng vạt riêng. Khi kéo, vải dồn về mép, giữ nguyên số vạt và trạng thái ở cảnh kế.
+
+## Máy quay và diễn xuất
+
+Theo trọng tâm câu chuyện. Hai người đối thoại thường cần trung cảnh cả hai. Khi kể quá khứ, cho thấy sự việc trong quá khứ. Giữ trục nhìn. Tin nhắn liên tiếp dùng chung góc, tiến nhẹ đến dòng mới. Nhân vật nhìn thiết bị thật, bảng phóng to chỉ giúp khán giả đọc. Dùng chuyển động nối khi đổi tư thế. Giữ vị trí nhân vật qua các cú cắt.
+
+## Động tác dùng lại
+
+- Đứng nghỉ thả tay thẳng. Quay trái phải bằng lật cả cụm và đổi lớp. Giữ chữ đọc đúng. Tránh xoay vòng, kéo xiên, biến dạng và nhún vô cớ.
+- Đi từ đứng yên, dịch người ngay bước đầu, chân trụ bám đất. Dừng thì duỗi gối. Chạy hài dùng vòng chân xoáy kèm bụi phía sau, thân hướng tới trước. Bơi có gợn tại mặt nước.
+- Nhặt đồ theo thứ tự nhìn, hạ người, chạm, gắn vật vào tay rồi đứng. Trao vật chỉ đổi tay giữ khi hai tay gặp nhau. Đũa bắt đầu tại bàn tay.
+- Điện thoại ngang bụng, nằm trước bàn tay. Bấm bằng nhịp nâng hạ nhỏ cả cánh tay và máy. Không chèn ngón tay lên màn hình phóng to.
+- Khói có thể diễn tả thao tác nhanh như rửa chén hoặc ăn. Đặt tại điểm tiếp xúc, để lộ kết quả sau khi tan. Mặc định ăn hoặc uống hết sau nhịp, chỉ giảm từng phần khi truyện cần.
+- Đám đông phụ có thể dùng nhóm bóng người bàn tán. Quơ tay cầu cứu khác với xua đuổi. Quỳ cần hạ gối chạm đất và hướng về đúng người. Nhà sư lần hạt chậm liên tục khi đang cầm chuỗi.
+- Thoại dùng hai ảnh. Loa rung nhẹ đúng lúc phát tiếng. Cân nhạc theo cảm xúc và thử nghe trên loa nhỏ để lời vẫn rõ.

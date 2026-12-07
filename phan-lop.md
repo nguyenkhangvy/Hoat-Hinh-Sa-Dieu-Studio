@@ -1,0 +1,14 @@
+## Thoại cho mọi nhân vật và mọi tập
+Mỗi biểu cảm dùng đúng hai ảnh đồng vị trí, nghỉ và nói. Ưu tiên cặp trong kho. Giữ nguyên nét mặt, góc đầu và tỷ lệ. Đổi ảnh trực tiếp theo âm tiết, xen ảnh nghỉ ở nhịp ngắt. Cấm vẽ miệng tròn co giãn, nội suy hoặc chồng mờ. Người nghe và người độc thoại nội tâm giữ ảnh nghỉ. Kiểm tra đầu, giữa, cuối câu và khi đổi người nói.
+## Ngồi ghế có tay vịn
+Khi trò chuyện hoặc nghỉ, mặc định đặt khuỷu và cẳng tay dọc thanh vịn. Khi cầm đồ hoặc ra hiệu, chỉ nhấc tay cần dùng. Căn từng ghế theo phối cảnh. Hông chạm đệm, đùi hướng ra trước, gối nối liền cẳng chân, hai bàn chân đặt trên sàn. Giữ đúng dép từng người. Thanh gần che hông, cẳng tay nằm trên thanh. Phóng to kiểm tra hai bên ở đầu, giữa và cuối động tác, kể cả sau khi lật người hoặc đổi góc.
+## Tay nhân vật
+Ưu tiên tay gốc. Được vẽ lại khi ghép gây gượng, miễn khớp tỷ lệ, màu da, nét viền, tay áo, cổ tay và dáng ngón của chính nhân vật. Giữ một khuỷu tự nhiên, vai thả lỏng, cổ tay thuận hướng. Tránh kéo méo, gãy nét, thừa tay. So cận cảnh với mẫu gốc và xem toàn cảnh để kiểm tra dáng, điểm tì và thứ tự che khuất.
+Khi tựa ghế, lòng bàn tay úp xuống thanh vịn, mu tay hướng lên, ngón thả nhẹ qua mép. Kiểm tra riêng từng bên từ tay áo đến khuỷu, cổ tay và ngón. Không để hở khớp hay bàn tay lơ lửng.
+Kiểm tra cận cả bốn điểm vai, mép tay áo, khuỷu và cổ tay trên từng bên. Căn từ vai xuống trước khi đặt bàn tay. Không để hở da, đứt viền hoặc hai nét chồng nhau.
+Đối chiếu độ dài vai–khuỷu và khuỷu–cổ tay hai bên với dáng gốc. Chỉ thu ngắn theo phối cảnh có lý do. Điều chỉnh vị trí ngồi và điểm tì thay vì kéo dài tay để chạm ghế.
+Khi ngồi góc ba phần tư, dựng đủ hai tay cùng tỷ lệ. Nếu cùng tư thế thì dùng chung dáng và căn từng điểm tựa. Xếp tay xa sau thân, tay gần trước thân. Thân có thể che vai, khuỷu và một phần cẳng tay xa. Không ép cả hai tay lộ ra, không bẻ hoặc rút ngắn tay để né thân. Khi lật hướng phải đổi lớp theo góc máy.
+## Phân lớp trước khi ghép cảnh
+Tách vật thể theo chiều sâu và theo từng phần giao nhau. Với ghế, giữ mặt ngồi và lưng ghế phía sau, tiếp đến tay xa, thân và chân, trụ và thanh vịn gần, cuối cùng là tay đang tựa. Chỉ che đúng đường viền vật liệu đặc. Khe hở phải trong suốt để thấy áo, đùi hoặc nền thật phía sau. Không dán nguyên mảng nền đè lên người. Khi đổi góc phải xét lại thứ tự. Kiểm tra từng lớp riêng và phóng to các khe ở đầu, giữa, cuối chuyển động.
+Đã duyệt cách phân lớp ghế xe buýt. Dựng từ xa tới gần theo từng hàng. Tách lưng ghế, đệm, tay vịn, trụ và khe hở. Giữ đúng tỷ lệ người kể cả phần bị che. Cửa kính chỉ hiện cảnh chuyển động trong vùng kính. Kiểm tra đầu, giữa và cuối khi camera di chuyển. Mẫu này dùng để đối chiếu che khuất, chưa chốt dáng chân.
+
