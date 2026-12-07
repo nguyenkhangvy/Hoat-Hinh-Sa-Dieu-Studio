@@ -5,3 +5,5 @@ outputs/
 *.fla
 *.rar
 *.zip
+kho-tai-nguyen/*
+!kho-tai-nguyen/.gitkeep
