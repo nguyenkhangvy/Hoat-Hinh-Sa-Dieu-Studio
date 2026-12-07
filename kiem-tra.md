@@ -7,3 +7,4 @@ Ghi tên cảnh, phiên bản, mốc thời gian, người kiểm tra và bằng
 - [ ] So cảnh liền trước và sau. Vật cầm, vị trí, ánh sáng và góc nhìn liên tục.
 - [ ] Xem MP4 ở tốc độ thật. Kiểm tra âm thanh, nhịp thoại, chữ và mép khung khi máy di chuyển.
 - [ ] Ghi lỗi, sửa và xem lại bản xuất. Phân biệt phần đã duyệt với phần còn thử.
+- [ ] Đã đối chiếu giao diện với điện thoại thật và đặt cảnh mới cạnh cảnh chuẩn để kiểm tra nét vẽ, ánh sáng, vật liệu và bố cục.

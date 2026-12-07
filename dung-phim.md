@@ -19,3 +19,11 @@ Theo trọng tâm câu chuyện. Hai người đối thoại thường cần tru
 - Khói có thể diễn tả thao tác nhanh như rửa chén hoặc ăn. Đặt tại điểm tiếp xúc, để lộ kết quả sau khi tan. Mặc định ăn hoặc uống hết sau nhịp, chỉ giảm từng phần khi truyện cần.
 - Đám đông phụ có thể dùng nhóm bóng người bàn tán. Quơ tay cầu cứu khác với xua đuổi. Quỳ cần hạ gối chạm đất và hướng về đúng người. Nhà sư lần hạt chậm liên tục khi đang cầm chuỗi.
 - Thoại dùng hai ảnh. Loa rung nhẹ đúng lúc phát tiếng. Cân nhạc theo cảm xúc và thử nghe trên loa nhỏ để lời vẫn rõ.
+
+## Điện thoại và tính nhất quán của bối cảnh
+
+Giao diện điện thoại phải giống thiết bị thật. Chọn một hệ điều hành và một mẫu máy cho từng nhân vật. Trước khi dựng, đối chiếu ảnh giao diện thật của đúng tác vụ. Giữ tỷ lệ màn hình, thanh trạng thái, sóng, pin, giờ, cỡ chữ, lề, biểu tượng, vùng điều hướng và cách bố trí nút nhất quán. Kiểm tra dấu tiếng Việt. Dùng dữ liệu hư cấu.
+
+- Chuyển khoản có trạng thái, số tiền, người nhận, thời gian và nút hoàn tất. Bài đăng có ảnh đại diện, tên, thời gian và hàng tương tác. Cuộc gọi có khung hình từ camera đúng bối cảnh, hình thu nhỏ, nút mic, camera và kết thúc.
+- Hiển thị đúng tiến trình trước và sau thao tác. Nhân vật nhìn máy trên tay. Khi cần đọc, phóng vào nội dung hoặc đặt bản phóng cạnh người dùng. Giữ nguyên giao diện khi đổi cỡ cảnh. Không chèn ngón tay giả lên hình phóng.
+- Chọn ảnh bối cảnh đã duyệt làm mẫu trực tiếp khi tạo cảnh mới. Đối chiếu cạnh nhau ở cùng tỷ lệ, kể cả khi chuyển từ quê lên phố. Kiểm tra độ dày và màu viền, bảng màu, độ chi tiết vật liệu, nét cây lá, hướng sáng và kiểu đổ bóng. Giữ sơ đồ, cửa, đồ đạc và lối đi nhất quán khi đổi góc.
