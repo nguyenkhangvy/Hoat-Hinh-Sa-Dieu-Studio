@@ -80,7 +80,7 @@ def render(path):
     if proc.returncode:
         raise RuntimeError('FFmpeg failed')
     tmp.replace(output)
-    print(output)
+    print(ascii(str(output)))
 
 def demo():
     # Original geometric mascot. The transparent gap below the rail must show the coat.
