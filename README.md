@@ -26,4 +26,3 @@ Xuất MP4 H.264 có âm thanh AAC. Xem lại trên điện thoại và điền 
 - [Cách đóng góp](CONTRIBUTING.md)
 
 Có thể mở thư mục bằng Codex và yêu cầu “Đọc hướng dẫn dự án, kiểm kê tài nguyên của tôi, dựng cảnh thử 8 giây rồi tự kiểm tra từng mục. Báo phần còn thiếu trước khi tạo mới.”
-

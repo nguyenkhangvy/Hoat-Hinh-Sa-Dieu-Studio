@@ -7,3 +7,7 @@ outputs/
 *.zip
 kho-tai-nguyen/*
 !kho-tai-nguyen/.gitkeep
+.venv/
+__pycache__/
+*.wav
+*.mp3
