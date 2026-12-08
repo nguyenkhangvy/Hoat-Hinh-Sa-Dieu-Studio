@@ -26,3 +26,11 @@ Khi trò chuyện hoặc nghỉ, mặc định đặt khuỷu và cẳng tay d�
 ## Thoại cho mọi nhân vật và mọi tập
 
 Mỗi biểu cảm dùng đúng hai ảnh đồng vị trí, nghỉ và nói. Ưu tiên cặp trong kho. Giữ nguyên nét mặt, góc đầu và tỷ lệ. Đổi ảnh trực tiếp theo âm tiết, xen ảnh nghỉ ở nhịp ngắt. Cấm vẽ miệng tròn co giãn, nội suy hoặc chồng mờ. Người nghe và người độc thoại nội tâm giữ ảnh nghỉ. Kiểm tra đầu, giữa, cuối câu và khi đổi người nói.
+
+## Tách ngay từ bản gốc
+
+Vẽ đủ thân mặc áo và phần bị che. Tách đầu, hai bên tay chân, bàn tay, bàn chân và đặt tâm xoay tại khớp. Giữ chiều dài từng đoạn. Lưu bản gốc còn lớp.
+
+Mỗi phụ kiện có nhóm riêng. Với cặp, đặt thân cặp sau lưng, hai quai trước áo, tay gần che quai khi đi ngang. Neo cả nhóm theo thân. Tháo nhóm phải lộ áo nguyên vẹn. Khi lật hướng, xét lại lớp gần và xa.
+
+Xe có khung, bánh riêng xoay quanh trục, cụm lái, điểm nắm hai bên, yên và gác chân. Xen chân xa và gần đúng chiều sâu. Giữ người, xe và mũ chỉnh được độc lập.

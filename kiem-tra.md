@@ -22,3 +22,10 @@ Ghi tên cảnh, phiên bản, tên mẫu kho và mốc thời gian đã xem. V�
 - [ ] Xem MP4 ở tốc độ thật. Nghe lời và nhìn hành động cùng lúc. Kiểm tra nguồn phát, nhịp thoại, nhạc, chữ và mép khung khi máy di chuyển.
 - [ ] Riêng cảnh đầu tiên, so bản động với clip mẫu kho ở tốc độ phát bình thường. Kiểm tra cả nét vẽ, dáng và nhịp động tác trước khi dựng hàng loạt.
 - [ ] Xem lại đoạn đã sửa cùng cảnh liền trước và sau. Ghi phần đã kiểm tra, phần còn thử và phần đã được người dùng duyệt.
+
+## Trước khi nhận nhân vật vào kho
+
+- [ ] Tắt từng nhóm phụ kiện. Áo còn đủ, không sót quai, lỗ hoặc nét thừa.
+- [ ] Nâng và hạ từng tay, lật hướng, kiểm tra vai, khuỷu, cổ tay và phần che ở cả hai đầu cùng giữa động tác.
+- [ ] Với xe, thử quay bánh, đổi hướng lái, kiểm tra tay nắm, hông và chân.
+- [ ] Xem khung xuất từ phim để xác nhận cảnh dùng đúng bộ lớp mới, kể cả hồi tưởng.
