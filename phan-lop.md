@@ -1,5 +1,11 @@
 # Ghép cảnh theo lớp
 
+## Chuẩn bị tài nguyên có thể diễn lại
+
+Ngay khi vẽ thêm một tư thế, lưu các bộ phận sẽ cử động thành lớp riêng. Giữ cùng hệ tọa độ, ghi thứ tự che khuất, điểm xoay và lớp cha. Ví dụ khi nâng vai, cả cánh tay đi theo. Khi gập khuỷu, chỉ cẳng tay và bàn tay đi theo. Tách chân tương tự từ hông đến gối, cổ chân và giày. Vẽ bù phần lộ ra khi khớp chuyển động.
+
+Với xe, tách người lái, người ngồi sau, khung, yên, bánh, càng và ghi-đông. Đặt trục bánh tại tâm. Căn hai tay với hai tay nắm, hông với yên và chân với gác chân. Nếu tầm với sai, chỉnh góc nhìn và kích thước xe. Khi quay bánh, càng và phanh giữ đúng chỗ. Lưu lớp gốc và thông tin khớp cạnh bản xem thử.
+
 ## Phân lớp trước khi ghép cảnh
 
 Tách vật thể theo chiều sâu và theo từng phần giao nhau. Với ghế, giữ mặt ngồi và lưng ghế phía sau, tiếp đến tay xa, thân và chân, trụ và thanh vịn gần, cuối cùng là tay đang tựa. Chỉ che đúng đường viền vật liệu đặc. Khe hở phải trong suốt để thấy áo, đùi hoặc nền thật phía sau. Không dán nguyên mảng nền đè lên người. Khi đổi góc phải xét lại thứ tự. Kiểm tra từng lớp riêng và phóng to các khe ở đầu, giữa, cuối chuyển động.

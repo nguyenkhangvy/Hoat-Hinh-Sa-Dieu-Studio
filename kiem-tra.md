@@ -10,6 +10,8 @@ Ghi tên cảnh, phiên bản, tên mẫu kho và mốc thời gian đã xem. V�
 
 ## Khi ghép và cho nhân vật diễn
 
+- [ ] Với hình vừa vẽ, mở lại các lớp đã lưu. Thử xoay riêng từng khớp trong biên độ cần dùng. Kiểm tra cả phần vừa lộ ra, mép khung và các bộ phận đi theo. Với xe, thử quay bánh riêng và kiểm tra hai tay trên ghi-đông.
+
 - [ ] Đúng vai, trang phục, hướng mắt và biểu cảm ở nhịp phản ứng. Kiểm tra cặp ảnh nghỉ/nói khi bắt đầu, giữa, cuối câu và lúc đổi người nói.
 - [ ] Xem trước, đúng lúc và sau tiếp xúc. Kiểm tra vai, khuỷu, cổ tay, hông, chân, giày, điểm tì hoặc điểm cầm. Kiểm tra lại sau khi lật người.
 - [ ] Bật tắt từng lớp ở chỗ giao nhau. Tay xa có thể khuất sau thân, chân bám sàn, khe hở thấy đúng phần phía sau. Vật chuyển động quanh đúng điểm gắn, để lộ đúng phần nền.
